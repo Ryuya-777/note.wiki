@@ -1,8 +1,7 @@
 # Swiftの基本仕様
-### 【用途】
-Swiftの個人学習メモ
 
-### 基本機能
+## 基本機能
+* [データ型](https://github.com/Ryuya-777/note/wiki/Any%E5%9E%8B)
 
 
 
